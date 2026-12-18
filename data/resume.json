@@ -72,8 +72,8 @@
         "en": "Immediate availability"
       },
       {
-        "es": "Presencial e híbrido en Cuenca",
-        "en": "On-site and hybrid in Cuenca"
+        "es": "Presencial e híbrido",
+        "en": "On-site and hybrid"
       },
       {
         "es": "Disponible para trabajo remoto internacional",
@@ -327,7 +327,6 @@
         "PostgreSQL",
         "GitLab CI/CD",
         "Docker",
-        "Kubernetes (K3s)",
         "Cloudflare"
       ],
       "highlights": [
